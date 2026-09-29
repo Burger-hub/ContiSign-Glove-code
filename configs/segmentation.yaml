@@ -1,0 +1,12 @@
+sampling_hz: 100
+filter_order: 2
+filter_band: [0.005, 0.15]
+ewma_alpha: 0.08
+iou_threshold: 0.5
+k_high: 0.24
+k_low: 0.1
+dyn_window: 100
+floor_high: 0.00011435297422560135
+floor_low: 0.000017358705683394738
+min_duration_ms: 260
+merge_gap_ms: 0

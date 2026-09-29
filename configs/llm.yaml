@@ -1,0 +1,7 @@
+model_id: Qwen/Qwen2.5-3B-Instruct
+max_new_tokens: 40
+num_beams: 1
+do_sample: false
+repetition_penalty: 1.05
+precision: bfloat16_if_cuda_supported_else_float16
+local_files_only: true

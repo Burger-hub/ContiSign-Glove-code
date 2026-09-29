@@ -1,0 +1,13 @@
+file,start_frame,end_frame,class_index
+continuous_001.csv,380,492,0
+continuous_001.csv,546,670,10
+continuous_001.csv,741,877,19
+continuous_001.csv,1221,1343,0
+continuous_001.csv,1395,1526,10
+continuous_001.csv,1583,1750,19
+continuous_002.csv,373,484,0
+continuous_002.csv,542,647,20
+continuous_002.csv,744,856,15
+continuous_002.csv,965,1090,0
+continuous_002.csv,1159,1247,20
+continuous_002.csv,1331,1461,15
