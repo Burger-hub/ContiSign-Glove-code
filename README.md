@@ -1,4 +1,4 @@
-# EdgeLLM-Glove: Anonymous Code Release
+# EdgeLLM-Glove: Code Release
 
 ## 1. Overview
 
