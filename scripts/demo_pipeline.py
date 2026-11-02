@@ -1,4 +1,4 @@
-"""Path-independent formal perception pipeline, optionally followed by Edge-LLM."""
+"""ContiSign-Glove sensor-to-gloss pipeline with optional local sentence reconstruction."""
 import argparse
 import json
 import sys

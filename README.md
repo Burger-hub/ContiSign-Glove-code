@@ -1,8 +1,8 @@
-# EdgeLLM-Glove: Code Release
+# ContiSign-Glove: Code Release
 
 ## 1. Overview
 
-This release contains 14-channel triboelectric–inertial preprocessing, SDE-based adaptive hysteresis segmentation, 50-class SE-BiGRU recognition, fixed three-scale MSTV, and optional local Qwen2.5-3B-Instruct gloss-to-text reconstruction. Segmentation and recognition evaluation scripts are included. The small example dataset is for functional verification only.
+ContiSign-Glove supports continuous sign language decoding with adaptive segmentation and local sentence reconstruction. This release contains 14-channel triboelectric–inertial preprocessing, SDE-based adaptive hysteresis segmentation, 50-class SE-BiGRU recognition, fixed three-scale MSTV, and optional local Qwen2.5-3B-Instruct gloss-to-text reconstruction. Segmentation and recognition evaluation scripts are included. The small example dataset is for functional verification only.
 
 ## 2. Repository Structure
 
@@ -54,7 +54,7 @@ python scripts/train_recognizer.py --config configs/recognition.yaml --scale 200
 
 The included example data are intended for functional verification rather than full model retraining.
 
-## 8. Edge-LLM Setup
+## 8. Local Sentence Reconstruction Setup
 
 The model is `Qwen/Qwen2.5-3B-Instruct`. Its weights are not redistributed; obtain them from the official provider. The prompt and output processing are in `src/llm_reconstruction.py`, and deterministic decoding with a maximum of 40 new tokens is specified in `configs/llm.yaml`. The demo accepts `--llm-model-path` for a local model directory when `--skip-llm` is omitted.
 

@@ -1,1 +1,1 @@
-"""Anonymous EdgeLLM-Glove release modules."""
+"""Anonymous ContiSign-Glove release modules."""
