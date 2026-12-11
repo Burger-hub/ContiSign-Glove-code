@@ -60,8 +60,4 @@ The model is `Qwen/Qwen2.5-3B-Instruct`. Its weights are not redistributed; obta
 
 ## 9. Example Data
 
-The included example data are a small anonymized subset provided solely for functional verification of the released pipeline. They are not intended to reproduce the complete quantitative results reported in the manuscript.
-
-## 10. Double-Blind Review
-
-This repository has been prepared for double-blind peer review. Author names, affiliations, institutional paths, and other identifying information have been removed.
+The included example data are a small anonymized subset provided solely for functional verification of the released pipeline. 
